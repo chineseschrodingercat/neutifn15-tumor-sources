@@ -25,6 +25,6 @@ for i,(name,df) in enumerate(tables):
    for c in s[letter][1:]:c.number_format='0.0%'
    if name=='Tumor overview':s.conditional_formatting.add(f'{letter}2:{letter}{s.max_row}',ColorScaleRule(start_type='num',start_value=0,start_color='FFFFFF',end_type='num',end_value=1,end_color='65ADA5'))
  s.auto_filter.ref=s.dimensions
-target=h/'Signature_source_resource_v2.xlsx';w.save(target)
+target=h/'Signature_source_resource.xlsx';w.save(target)
 check=load_workbook(target,read_only=True);assert len(check.sheetnames)==7 and check['Tumor overview'].max_row==20
 print(check.sheetnames)

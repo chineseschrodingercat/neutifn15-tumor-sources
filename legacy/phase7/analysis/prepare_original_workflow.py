@@ -42,6 +42,6 @@ For true-profile comparisons, pair sample IDs across the two linear CPM files an
 
 The paper's group outputs for Mariathasan are published in its Supplementary Figure S10 (BLCA): NeutIFN-15 0.9681 and IFN-gamma-6 0.5011. These are published values, not outputs generated from these files. The separate negative-binomial control in the manuscript uses measured whole-tumor expression, without LM10 or cell-specific imputation.
 """,encoding='utf8')
-with zipfile.ZipFile(h/'CIBERSORTx_inputs_v2.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as z:
+with zipfile.ZipFile(h/'CIBERSORTx_inputs.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as z:
  for p in sorted(dest.iterdir()):z.write(p,p.name)
-print(len(list(dest.iterdir())),(h/'CIBERSORTx_inputs_v2.zip').stat().st_size)
+print(len(list(dest.iterdir())),(h/'CIBERSORTx_inputs.zip').stat().st_size)
