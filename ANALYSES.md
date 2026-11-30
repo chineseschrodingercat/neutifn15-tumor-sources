@@ -60,4 +60,4 @@ python analysis/figures/figures.py
 python analysis/figures/spatial_figure.py
 ```
 
-The figures are written under `manuscript/figures/`; the matched-specimen, attribution and spatial figures are Figs. 3–5 of the article and the signature reference is Fig. 7. See Supplementary Tables 4 and 5 for differences in lineage annotation, specimen timing and outcome definitions.
+`figures.py` writes the matched-specimen figure as `manuscript/figures/Figure_3` and `spatial_figure.py` writes the spatial figure as `Figure_5`; `figures.py` also renders an earlier clinical layout (`Earlier_clinical_layout`), which Fig. 1 supersedes. The attribution figure (Fig. 4) and the signature reference (Supplementary Fig. 9) are rendered under `legacy/phase7/figures/` as `Figure_2` and `Figure_6`, the names of an earlier layout. See Supplementary Tables 4 and 5 for differences in lineage annotation, specimen timing and outcome definitions.
