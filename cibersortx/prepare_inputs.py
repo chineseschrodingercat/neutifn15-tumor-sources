@@ -57,6 +57,6 @@ def main(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--archive", type=Path, help="Original CIBERSORTx_inputs_v2.zip with the three frozen files")
+    source.add_argument("--archive", type=Path, help="The article's CIBERSORTx inputs archive with the three frozen files")
     source.add_argument("--legacy-root", type=Path, help="Prepared legacy directory containing IMvigor extracted count and clinical tables")
     main(parser.parse_args())

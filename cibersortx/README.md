@@ -10,9 +10,9 @@ Use Python 3.11 or later and run commands in this directory. The commands for fe
     python prepare_inputs.py --legacy-root ../legacy
     python run.py check
 
-Alternatively, a local copy of the study's historical CIBERSORTx_inputs_v2.zip can supply exactly the same files.
+Alternatively, the article's CIBERSORTx inputs archive can supply exactly the same files.
 
-    python prepare_inputs.py --archive /path/to/CIBERSORTx_inputs_v2.zip
+    python prepare_inputs.py --archive "/path/to/CIBERSORTx inputs.zip"
 
 The hash-verified files remain in the local data directory. The measured mixture has 31,085 genes and 298 evaluable patients. The study object contains 348 specimens from 347 patients. Both specimens for the repeated patient lacked an evaluable response. Every evaluable patient has a unique key and a source response category confirmed against cBioPortal. The 199 fixed permutations retain the original group sizes of 68 and 230.
 
