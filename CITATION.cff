@@ -1,8 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this version of the analysis software and the original studies underlying the data you use."
+message: "Please cite this software and the original studies underlying the data you use."
 title: "NeutIFN-15 tumor sources"
-version: "1.0.0"
-date-released: 2026-11-29
+date-released: 2026-11-30
 authors:
   - family-names: Liu
     given-names: Minhao
