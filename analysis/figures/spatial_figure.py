@@ -1,4 +1,4 @@
-"""Add the two independent whole-panel spatial comparisons to Figure 3."""
+"""Add the two independent whole-panel spatial comparisons to the spatial figure (Fig. 5 of the article)."""
 from io import BytesIO
 from pathlib import Path
 import re
@@ -53,10 +53,10 @@ extra=bh*width/bw
 group=etree.SubElement(base,'{http://www.w3.org/2000/svg}g',transform=f'translate(0,{height}) scale({width/bw})')
 for child in block:group.append(deepcopy(child))
 base.set('height',f'{height+extra:.4f}pt');base.set('viewBox',f'0 0 {width} {height+extra:.4f}')
-etree.ElementTree(base).write(str(out/'Figure_3.svg'),encoding='utf-8',xml_declaration=True)
+etree.ElementTree(base).write(str(out/'Figure_5.svg'),encoding='utf-8',xml_declaration=True)
 top=Image.open(old/'Figure_3.png').convert('RGB')
 bottom=Image.open(png).convert('RGB')
 if bottom.width!=top.width:bottom=bottom.resize((top.width,round(bottom.height*top.width/bottom.width)),Image.Resampling.LANCZOS)
 final=Image.new('RGB',(top.width,top.height+bottom.height),'white')
-final.paste(top,(0,0));final.paste(bottom,(0,top.height));final.save(out/'Figure_3.png',dpi=(600,600))
+final.paste(top,(0,0));final.paste(bottom,(0,top.height));final.save(out/'Figure_5.png',dpi=(600,600))
 

@@ -75,7 +75,7 @@ def fig1():
         ax.text(.05,.86,f'ρ = {spearmanr(x,y).statistic:.2f}',transform=ax.transAxes)
         ax.set(xlim=(2,9.5),ylim=(2,9.5),title=cohort+' neutrophils',xlabel='Blood expression score')
     axes[4].set_ylabel('Tumor expression score')
-    save(fig,'Figure_1')
+    save(fig,'Figure_3')
 
 def fig5():
     d=pd.read_csv(source/'IMvigor_348_observed_GSVA.tsv',sep='\t')
@@ -132,7 +132,7 @@ def fig5():
     plt.setp(ax.get_xticklabels(),rotation=30,ha='right',fontsize=6.8)
     ax.axhline(.5,ls=':',lw=.8,color='.5')
     tag(ax,'d',-.09)
-    save(fig,'Figure_5')
+    save(fig,'Earlier_clinical_layout')
 
 if __name__=='__main__':
     fig1()
