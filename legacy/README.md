@@ -8,9 +8,9 @@ Use Python 3.13 and a separate environment for the archived Python package versi
 
 ## Recalculate from existing analytical inputs
 
-If you have the study's historical Reviewer_code_v2.zip, restore its analytical inputs with the command below. The staging command extracts only the 103 files named in the checksum manifest, verifies their contents and uses the public code in this directory. It will report any existing file with different contents.
+If you have the study's earlier reviewer code archive, restore its analytical inputs with the command below. The staging command extracts only the 103 files named in the checksum manifest, verifies their contents and uses the public code in this directory. It will report any existing file with different contents.
 
-    python stage_replay_inputs.py /path/to/Reviewer_code_v2.zip
+    python stage_replay_inputs.py /path/to/reviewer_code_archive.zip
     python phase7/analysis/source_genes.py
     python phase7/analysis/lineage_resource.py
     python phase7/analysis/capture_consequences.py
