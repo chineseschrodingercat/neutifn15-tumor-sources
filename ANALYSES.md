@@ -1,10 +1,12 @@
 # Reproducing the current analyses
 
+The [extended analyses and extraction guide](analysis/review_20261204/REPLAY.md) cover the paired clinical meta-analysis, covariance controls, melanoma compartment scores, DepMap and xenograft data, and the expanded source atlas. Follow that guide for the additional analyses.
+
 The source data distributed with the article can be extracted under `data/figure_source/`. The [original analysis pipeline](legacy/README.md) rebuilds these intermediate tables from their inputs. Run the original figure scripts before rendering the revised figures when working entirely from source data. Where donor-level inputs are required, follow the upstream study's access and redistribution terms.
 
 ### Open response-group simulation
 
-Extract `open_group_designs/` from the article's CIBERSORTx inputs archive into `data/open_group_simulation/inputs/` and follow [analysis/open_group_simulation/README.md](analysis/open_group_simulation/README.md). The scripts reproduce Fig. 2, Supplementary Fig. 8, Supplementary Table 6 and the new Figs. 1 and 6.
+Extract `open_group_designs/` from the article's CIBERSORTx inputs archive into `data/open_group_simulation/inputs/` and follow [analysis/open_group_simulation/README.md](analysis/open_group_simulation/README.md). These scripts generate the underlying simulation results and Supplementary Fig. 8. For the current published-layout figures, extract Source data.zip directly under data/ in the repository root and run the [figure scripts](analysis/nc_format_20261204/README.md) for Figs. 1, 2, 6 and Supplementary Fig. 11. The figure-to-table map is data/Figure_panel_index.tsv.
 
 ### Clinical scores
 

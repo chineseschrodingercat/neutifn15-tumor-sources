@@ -4,16 +4,19 @@ This repository accompanies *Whole-tumor scores of a neutrophil interferon signa
 
 ## Analyses
 
+The [installable Python audit tool](tools/neutifn_audit/README.md) attributes a within-sample rank score to measured lineages and compares fixed patient scores with a group workflow refitted under permuted outcomes. It includes a synthetic demo and a replay against the study source tables.
+
 | Directory | Contents |
 |---|---|
 | [Original analyses](legacy/README.md) | Patient-level molecular shares, exact decomposition of the rank score, same-donor blood and tumor cohorts, tumor models, clinical comparators and the reference of 19 signatures. |
+| [Extended analyses](analysis/review_20261204/REPLAY.md) | Paired cohort AUCs, gene dependence, melanoma response by lineage, cancer model expression and five additional marker lists (24 total). |
 | [Open response-group simulation](analysis/open_group_simulation/README.md) | Open implementation of the outcome-group imputation and simulation workflow over 270 fixed label designs: observed labels, permutations, cohort-size subsamples and label sets with known patient-level AUC (Fig. 2, Supplementary Fig. 8). |
 | [Clinical comparison](analysis/clinical_reanalysis) | Figure S10 extraction, study and specimen reconciliation, scoring measured tumor expression, signed response AUCs and patient bootstrap intervals. |
 | [External tumor cohorts](analysis/tumor_attribution) | Recovery-aware molecular attribution and the held-out lung cohort score decomposition. |
 | [Spatial and protein validation](analysis/spatial_validation) | Visium HD whole-section denominators, GeoMx pan-cytokeratin masks and multiplex tissue protein measurements. |
 | [Cell annotations and deconvolution](analysis/deconvolution_audit) | Audit of circulating epithelial labels, generation of blinded HiRes input and evaluation against measured expression. |
 | [CIBERSORTx workflow](cibersortx/README.md) | IMvigor210 input reconstruction, refitting after permuting patient response labels, and separate patient-level HiRes scoring. Stanford execution requires the corresponding software access. |
-| [Figures](analysis/figures) | Multicohort comparison and updated patient-level and spatial displays. |
+| [Current figures](analysis/nc_format_20261204/README.md) | Figs. 1, 2 and 6 and Supplementary Fig. 11. Use the accompanying source-data archive and its panel index. |
 
 ## Reproduction
 

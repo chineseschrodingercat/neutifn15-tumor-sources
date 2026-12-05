@@ -1,0 +1,22 @@
+display	files
+Fig. 1	clinical_reanalysis/published_vs_measured.tsv, clinical_reanalysis/patient_scores.tsv, IMvigor_correlations.tsv, IMvigor_348_observed_GSVA.tsv, Figure_5ab_clinical.tsv, review_20261204/clinical/pretreatment_auc_and_paired_differences.tsv, review_20261204/clinical/pretreatment_random_effects.tsv, clinical_reanalysis/figure_sample_units.tsv
+Fig. 2, Supplementary Fig. 8, Supplementary Table 6	open_group_simulation/, review_20261204/mechanism/dependence_observed.tsv, review_20261204/mechanism/dependence_permutation.tsv, review_20261204/replay_inputs/open_group_simulation/inputs/contrasts.tsv, clinical_reanalysis/figure_sample_units.tsv
+Fig. 3, Supplementary Fig. 1	Figure_1a_leading_lineage.tsv, Figure_1.xlsx, Supplementary_Figure_1.xlsx
+Fig. 4, Supplementary Fig. 2	Figure_2.xlsx, Supplementary_Figure_2.xlsx, paired_GSVA_lineage_removal.tsv
+Fig. 5	Figure_3a_CRC_centroids.parquet, Figure_3b_CRC_lineage_shares.tsv, Figure_3b_nuclear.tsv, Figure_3cd_HNSCC_shares.tsv, spatial_validation/visium_section_summary.tsv, spatial_validation/geomx_patient_summary.tsv
+Fig. 6, Supplementary Fig. 4	Figure_4a_b_organoid_RNA.tsv, Figure_4c_organoid_proteins.tsv, Supplementary_Figure_4*.tsv, review_20261204/cell_lines/depmap_model_scores.tsv, review_20261204/cell_lines/pdx_model_scores.tsv
+Supplementary Fig. 3	Supplementary_Figure_3*.tsv
+Supplementary Fig. 5	Supplementary_Figure_5a.tsv through Supplementary_Figure_5f.tsv
+Supplementary Fig. 6a,b	group_NB_control.tsv, group_NB_design.json
+Supplementary Fig. 6c,d	NeutIFN15_partition.tsv, JAVELIN_partition_models.tsv
+Supplementary Fig. 7	Supplementary_Figure_7a.tsv through Supplementary_Figure_7f.tsv
+Supplementary Fig. 9a,b	lineage_resource_patients.tsv, lineage_resource_summary.tsv, lineage_resource_membership.tsv
+Supplementary Fig. 9c,d	IFN_source_gene_summary.tsv
+Supplementary Table 3	nuclear_spatial_shares.tsv, xenium_neighborhood.tsv, capture_thresholds.tsv, IMC_patient_fractions.tsv
+Supplementary Table 4	tumor_attribution/
+Supplementary Table 5	clinical_reanalysis/
+CRC blood epithelial sensitivity	deconvolution_audit/
+Spatial ISG15 protein	spatial_validation/codex_crc_patients.tsv and spatial_validation/codex_crc_core_lineages.tsv
+Supplementary Fig. 10	review_20261204/resource/leading_source_by_cohort.tsv, review_20261204/resource/leading_source_by_patient.tsv
+Supplementary Fig. 11	review_20261204/melanoma/response_by_compartment.tsv, review_20261204/melanoma/equal_cell_sensitivity.tsv, review_20261204/melanoma/patient_compartment_scores.tsv
+Supplementary Table 8	review_20261204/clinical/pretreatment_auc_and_paired_differences.tsv, review_20261204/clinical/pretreatment_random_effects.tsv, review_20261204/clinical/published_IFNg6_interval_check.tsv, review_20261204/clinical/IM210_settings.tsv
